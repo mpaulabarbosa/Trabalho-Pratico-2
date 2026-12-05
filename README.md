@@ -70,19 +70,11 @@ Aplicação web para gestão de aluguel de automóveis, com dois perfis previsto
 ## Arquitetura
 O front-end React consome a API REST em Spring Boot, organizada em Controller, Service, Repository e Model. O login usa sessão HTTP.
 
-```mermaid
-flowchart LR
-  A[React + Vite] -->|HTTP/JSON| B[Controller]
-  B --> C[Service]
-  C --> D[Repository]
-  D --> E[(MongoDB Atlas)]
-```
-
 ### Exemplos de diagramas
 
-![Diagrama de Classes](Documentacao/SegundaVersao/DiagramaClassesAtualizado.jpg)
+![Diagrama de Classes](docs/SegundaVersao/DiagramaClassesAtualizado.jpg)
 
-![Diagrama de Componentes](Documentacao/PrimeiraVersao/DiagramaComponentes.jpg)
+![Diagrama de Componentes](docs/PrimeiraVersao/DiagramaComponentes.jpg)
 
 
 ## Instalação e Execução
