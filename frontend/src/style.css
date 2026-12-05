@@ -1,0 +1,25 @@
+body { 
+    font-family: sans-serif; 
+    max-width: 900px; 
+    margin: 20px auto; 
+    padding: 0 16px; 
+}
+input, button { padding: 6px 10px; 
+    margin: 4px 4px 4px 0; 
+}
+button { 
+    cursor: pointer; 
+}
+table { width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 8px; 
+}
+th, td { border: 1px solid #ccc; 
+    padding: 6px; 
+    text-align: left; 
+    vertical-align: top; 
+}
+.msg { 
+    background: #eef; 
+    padding: 8px; 
+}
