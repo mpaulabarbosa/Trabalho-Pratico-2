@@ -74,7 +74,7 @@ O front-end React consome a API REST em Spring Boot, organizada em Controller, S
 
 ![Diagrama de Classes](docs/SegundaVersao/DiagramaClassesAtualizado.jpg)
 
-![Diagrama de Componentes](docs/PrimeiraVersao/DiagramaComponentes.jpg)
+![Diagrama de Componentes](Documentacao/PrimeiraVersao/DiagramaComponentes.jpg)
 
 
 ## Instalação e Execução
@@ -88,8 +88,8 @@ O front-end React consome a API REST em Spring Boot, organizada em Controller, S
 ### Instalação de Dependências
 
 ```bash
-git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
-cd SEU_REPOSITORIO
+git clone https://github.com/mpaulabarbosa/Trabalho-Pratico-2.git
+cd Trabalho-Pratico-2
 ```
 
 #### Front-end (React)
