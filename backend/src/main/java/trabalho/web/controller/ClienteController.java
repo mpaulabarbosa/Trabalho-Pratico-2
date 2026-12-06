@@ -2,7 +2,7 @@ package trabalho.web.controller;
 
 import trabalho.web.model.Cliente;
 import trabalho.web.model.VinculoEmpregaticio;
-import trabalho.web.service.ClienteService; // ajuste se o pacote for outro
+import trabalho.web.service.ClienteService;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;
 import org.springframework.http.ResponseEntity;

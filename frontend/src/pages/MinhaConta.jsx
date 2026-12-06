@@ -55,7 +55,7 @@ export default function MinhaConta({ cliente, aoSair, aoAtualizar }) {
 
       <hr />
       <button onClick={sair}>Sair</button>
-      <button onClick={excluir}>Excluir minha conta</button>
+      <button className="perigo" onClick={excluir}>Excluir minha conta</button>
     </>
   );
 }

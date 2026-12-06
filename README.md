@@ -1,7 +1,7 @@
 # Sistema de Aluguel de Carros
 
 ## Status do Projeto
- **Em desenvolvimento.** O CRUD de clientes está implementado; os demais módulos estão planejados.
+ Sprint 3: protótipo funcional. Estão implementados o cadastro e a consulta de clientes, agentes e automóveis, a criação de pedidos de aluguel, a consulta do status, a avaliação financeira pelos agentes e o contrato de crédito.
 
 ## Índices
 - [Links Úteis](#-links-úteis)
@@ -43,15 +43,13 @@ Aplicação web para gestão de aluguel de automóveis, com dois perfis previsto
 ## Funcionalidades Principais
 
 **Implementadas**
-- Cadastro, login e logout de clientes
-- Consulta, edição e exclusão da própria conta
-- Até três vínculos empregatícios/rendimentos por cliente
-- Senha armazenada como hash (BCrypt)
-
-**Planejadas**
-- Cadastro de agentes e automóveis
-- Pedidos de aluguel e avaliação financeira
-- Contrato de crédito
+- Clientes: cadastro, login, consulta, edição e exclusão da própria conta; até 3 vínculos empregatícios com rendimentos.
+- Agentes: cadastro com nome, e-mail, CNPJ, endereço e tipo (EMPRESA ou BANCO); login, edição e exclusão da própria conta.
+- Automóveis: cadastro, consulta, edição e exclusão. O proprietário é o usuário logado (cliente, empresa ou banco), e só ele pode editar ou excluir o automóvel.
+- Pedidos de aluguel: o cliente cria, consulta, edita (enquanto em análise) e cancela os seus pedidos, e acompanha o status e a avaliação.
+- Avaliação financeira: o agente vê os pedidos em análise com os rendimentos do cliente, registra o parecer (aprovado ou reprovado) e a justificativa, e o status do pedido é atualizado.
+- Contrato de crédito: um agente do tipo banco concede crédito a um pedido aprovado, define valor e prazo e acompanha a situação do crédito.
+- Execução: o agente que aprovou o pedido o coloca em execução.
 
 | Status do pedido (planejado) | Significado |
 |---|---|
@@ -65,14 +63,14 @@ Aplicação web para gestão de aluguel de automóveis, com dois perfis previsto
 - Java e Spring Boot 4.2.0
 - Spring Data MongoDB e MongoDB Atlas
 - Spring Security Crypto (BCrypt)
-- React 18 e Vite
+- React 18, React Router e Vite
 
 ## Arquitetura
 O front-end React consome a API REST em Spring Boot, organizada em Controller, Service, Repository e Model. O login usa sessão HTTP.
 
 ### Exemplos de diagramas
 
-![Diagrama de Classes](docs/SegundaVersao/DiagramaClassesAtualizado.jpg)
+![Diagrama de Classes](docs/TerceiraVersao/DiagramaClassesFinal.jpg)
 
 ![Diagrama de Componentes](docs/PrimeiraVersao/DiagramaComponentes.jpg)
 

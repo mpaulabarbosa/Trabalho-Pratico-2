@@ -1,7 +1,7 @@
 # Documentação
 
 * Diagrama de Classes
-![DiagramaClasses](SegundaVersao/DiagramaClassesAtualizado.jpg)
+![DiagramaClasses](TerceiraVersao/DiagramaClassesFinal.jpg)
 
 * Diagrama de Casos
 ![DiagramaCasos](PrimeiraVersao/DiagramaCasos.jpg)
@@ -20,7 +20,7 @@
 
 3 \- **Como** Cliente, **eu quero** poder consultar, editar ou cancelar os meus pedidos de aluguel, **para** ajustar informações antes da aprovação ou desistir da solicitação. 
 
-4 \- **Como** Agente do tipo Empresa, **eu quer**o consultar a lista de pedidos pendentes e emitir uma avaliação financeira, **para** aprovar ou reprovar a solicitação de aluguel. 
+4 \- **Como** Agente do tipo Empresa, **eu quero**o consultar a lista de pedidos pendentes e emitir uma avaliação financeira, **para** aprovar ou reprovar a solicitação de aluguel. 
 
 5 \- **Como** Agente do tipo Banco, **eu quero** conceder um contrato de crédito para pedidos aprovados que demandam financiamento, **para** formalizar as condições financeiras da operação. 
 
