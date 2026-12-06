@@ -15,6 +15,7 @@
   - [Instalação de Dependências](#-instalação-de-dependências)
     - [Front-end (React)](#front-end-react)
     - [Back-end (Spring Boot)](#back-end-spring-boot)
+    - [Dados Exemplo](#dados-exemplo)
   - [Inicialização do Banco de Dados (MongoDB)](#-inicialização-do-banco-de-dados-mongodb)
   - [Como Executar a Aplicação](#-como-executar-a-aplicação)
     - [Terminal 1: Back-end (Spring Boot)](#terminal-1-back-end-spring-boot)
@@ -98,6 +99,13 @@ cd ..
 ```bash
 ./mvnw clean compile
 ```
+
+#### Dados Exemplo
+| Perfil | E-mail | Senha |
+|---|---|---|
+| Cliente |	maria@exemplo.com, joao@exemplo.com | 123 |
+| Agente (banco) | banco@exemplo.com | 123 |
+| Agente (empresa) | empresa@exemplo.com | 123 |
 
 ### Como Executar a Aplicação
 
