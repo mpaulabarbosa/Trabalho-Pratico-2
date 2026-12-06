@@ -34,7 +34,7 @@
 - [Licença](#-licença)
 
 ## Links Úteis
-- [Repositório](https://github.com/SEU_USUARIO/SEU_REPOSITORIO)
+- [Repositório](https://github.com/mpaulabarbosa/Trabalho-Pratico-2)
 - [MongoDB Atlas](https://www.mongodb.com/atlas)
 
 ## Sobre o Projeto
