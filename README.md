@@ -1,7 +1,7 @@
 # Sistema de Aluguel de Carros
 
 ## Status do Projeto
- Sprint 3: protótipo funcional. Estão implementados o cadastro e a consulta de clientes, agentes e automóveis, a criação de pedidos de aluguel, a consulta do status, a avaliação financeira pelos agentes e o contrato de crédito.
+ **Finalizado** Sprint 3: protótipo funcional. Estão implementados o cadastro e a consulta de clientes, agentes e automóveis, a criação de pedidos de aluguel, a consulta do status, a avaliação financeira pelos agentes e o contrato de crédito.
 
 ## Índices
 - [Links Úteis](#-links-úteis)
@@ -23,9 +23,7 @@
 - [Deploy](#-deploy)
 - [Estrutura de Pastas](#-estrutura-de-pastas)
 - [Demonstração](#-demonstração)
-  - [Aplicativo Mobile](#-aplicativo-mobile)
   - [Aplicação Web](#-aplicação-web)
-  - [Exemplo de saída no Terminal (para Back-end, API, CLI)](#-exemplo-de-saída-no-terminal-para-back-end-api-cli)
 - [Testes](#-testes)
 - [Documentações utilizadas](#-documentações-utilizadas)
 - [Autores](#-autores)
@@ -74,7 +72,6 @@ O front-end React consome a API REST em Spring Boot, organizada em Controller, S
 
 ![Diagrama de Componentes](docs/PrimeiraVersao/DiagramaComponentes.jpg)
 
-
 ## Instalação e Execução
 
 ### Pré-requisitos
@@ -101,9 +98,6 @@ cd ..
 ```bash
 ./mvnw clean compile
 ```
-
-### Inicialização do Banco de Dados (MongoDB)
-Não há scripts de criação. As coleções são criadas quando o primeiro dado é salvo. No Atlas, o IP de quem executa precisa estar liberado em **Network Access**.
 
 ### Como Executar a Aplicação
 
@@ -135,16 +129,18 @@ A aplicação ainda não foi publicada.
 .
 ├── docs/                      # diagramas
 │   ├── PrimeiraVersao/
-│   └── SegundaVersao/
+│   ├── SegundaVersao/
+│   └── TerceiraVersao/
 ├── frontend/
 │   ├── src/
 │   │   ├── pages/             # telas
+│   │   ├── components/        # componentes extras
 │   │   ├── routes/            # AppRoutes.jsx
 │   │   ├── api.js
 │   │   └── App.jsx
 │   ├── package.json
 │   └── vite.config.js
-├── frontend/
+├── backend/
 │   ├── src/main/java/ 
 │   ├── src/main/java/             # controller, service, repository, model
 │   ├── src/main/resources/        # application.properties
@@ -155,42 +151,24 @@ A aplicação ainda não foi publicada.
 ## Demonstração
 
 ### Aplicação Web
+
 | Tela | Rota |
 |---|---|
 | Login | `/login` |
-| Cadastro | `/cadastro` |
-| Minha conta | `/conta` |
+| Cadastro de cliente	| `/cadastro`	|
+| Cadastro de agente	| `/cadastro-agente` |
+| Minha conta	/conta	| `cliente` |
+| Meus pedidos	| `/pedidos` |
+| Avaliações	| `/avaliacoes` |
+| Contratos	| `/contratos` |
+| Automóveis | `/automoveis` |
 
-### Exemplo de saída no Terminal (para Back-end, API, CLI)
-Trecho ilustrativo:
-```
-Tomcat started on port 8080 (http)
-Started WebApplication in X seconds
-```
-
-| Método | Rota | Ação |
-|---|---|---|
-| POST | `/api/clientes` | Cadastrar |
-| POST | `/api/clientes/login` | Entrar |
-| POST | `/api/clientes/logout` | Sair |
-| GET | `/api/clientes/me` | Consultar |
-| PUT | `/api/clientes/me` | Editar dados |
-| PUT | `/api/clientes/me/vinculos` | Editar rendimentos |
-| DELETE | `/api/clientes/me` | Excluir conta |
-
-## Testes
-Roteiro de teste manual:
-1. Criar uma conta e entrar.
-2. Editar os dados cadastrais.
-3. Salvar até três rendimentos.
-4. Sair, entrar novamente e conferir os dados.
-5. Tentar cadastrar e-mail ou CPF repetido.
-6. Excluir a conta.
 
 ## Documentações utilizadas
 - [Spring Boot](https://docs.spring.io/spring-boot/)
 - [Spring Data MongoDB](https://docs.spring.io/spring-data/mongodb/reference/)
 - [React](https://react.dev/)
+- [React Router](https://reactrouter.com/)
 - [Vite](https://vite.dev/)
 - [MongoDB Atlas](https://www.mongodb.com/docs/atlas/)
 
@@ -198,7 +176,7 @@ Roteiro de teste manual:
 - [Maria Paula Barbosa](https://github.com/mpaulabarbosa)
 
 ## Contribuição
-Projeto acadêmico. Sugestões podem ser enviadas por *issues* ou *pull requests*.
+Projeto acadêmico.
 
 ## Agradecimentos
 Ao(à) professor(a) da disciplina.
