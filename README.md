@@ -165,7 +165,7 @@ A aplicação ainda não foi publicada.
 | Login | `/login` |
 | Cadastro de cliente	| `/cadastro`	|
 | Cadastro de agente	| `/cadastro-agente` |
-| Minha conta	/conta	| `cliente` |
+| Minha conta | `/conta` |
 | Meus pedidos	| `/pedidos` |
 | Avaliações	| `/avaliacoes` |
 | Contratos	| `/contratos` |
