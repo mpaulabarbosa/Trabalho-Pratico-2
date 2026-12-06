@@ -74,7 +74,7 @@ O front-end React consome a API REST em Spring Boot, organizada em Controller, S
 
 ![Diagrama de Classes](docs/SegundaVersao/DiagramaClassesAtualizado.jpg)
 
-![Diagrama de Componentes](Documentacao/PrimeiraVersao/DiagramaComponentes.jpg)
+![Diagrama de Componentes](docs/PrimeiraVersao/DiagramaComponentes.jpg)
 
 
 ## Instalação e Execução
