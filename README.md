@@ -97,6 +97,7 @@ cd ..
 
 #### Back-end (Spring Boot)
 ```bash
+cd backend
 ./mvnw clean compile
 ```
 
@@ -111,6 +112,7 @@ cd ..
 
 #### Terminal 1: Back-end (Spring Boot)
 ```bash
+cd backend
 ./mvnw spring-boot:run
 ```
 No PowerShell ou CMD: `.\mvnw.cmd spring-boot:run`
